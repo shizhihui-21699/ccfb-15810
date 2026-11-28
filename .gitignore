@@ -16,3 +16,8 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# message-builder component
+msgbuf/build/
+*.o
+*.dSYM/
